@@ -15,6 +15,10 @@ and how we interact with it.
 
 <br />
 
+[🧪 From the lab: XR syringe detection](https://github.com/juliejoyy/galaxyxr-syringe-detection)
+
+<br />
+
 [Email](mailto:semin021126@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/semin-lim-a289362b6/)
 
 </div>
