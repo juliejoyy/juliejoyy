@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/robot-and-hmd.png" alt="A cute robot with an XR headset" width="360" />
+<img src="assets/xr-robot-doodle.png" alt="A small hand-drawn robot wearing an XR headset" width="220" />
 
 ### Hello I'm Semin
 
